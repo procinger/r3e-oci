@@ -4,7 +4,7 @@ ARG PROTON_VERSION=GE-Proton11-11
 ARG WINE_REVISION=c53678ab22a85f0fad3588dd34f0452a463bd015
 
 ###### wine-build
-FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db AS wine-build
+FROM ubuntu:26.04@sha256:2431ef40ba297198424288808116592542a461063c4abe97e2bbe048582b8d49 AS wine-build
 
 ARG WINE_REVISION
 ARG PROTON_VERSION
@@ -76,7 +76,7 @@ RUN set -eu \
     && printf '%s\n' "$WINE_REVISION" > /out/wine-revision
 
 ###### proton-runtime
-FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db AS proton-runtime
+FROM ubuntu:26.04@sha256:2431ef40ba297198424288808116592542a461063c4abe97e2bbe048582b8d49 AS proton-runtime
 
 ARG TARGETARCH
 ARG PROTON_VERSION
