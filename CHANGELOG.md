@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.6](https://github.com/procinger/r3e-oci/compare/v0.1.5...v0.1.6) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** update docker/dockerfile:1 docker digest to 572cebb ([a1ec7f9](https://github.com/procinger/r3e-oci/commit/a1ec7f9b3d4619b2d00a410c222abb29f214449d))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([89451bd](https://github.com/procinger/r3e-oci/commit/89451bdf9c57b84bb04366fb12ba3ccde5778a6a))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([df2e470](https://github.com/procinger/r3e-oci/commit/df2e470518cf0020ac58ac3b24e706c8c3c98dfa))
+* **deps:** update ubuntu:26.04 docker digest to 2431ef4 ([1e3930c](https://github.com/procinger/r3e-oci/commit/1e3930c2c311439ad17f16eadb545e556f5bff53))
+* **deps:** update ubuntu:26.04 docker digest to a8417de ([bd1d78f](https://github.com/procinger/r3e-oci/commit/bd1d78f3e7a1132a3f0f75640228e1c1f169c2ef))
+
 ## [0.1.5](https://github.com/procinger/r3e-oci/compare/v0.1.4...v0.1.5) (2026-11-19)
 
 
