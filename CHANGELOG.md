@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.7](https://github.com/procinger/r3e-oci/compare/v0.1.6...v0.1.7) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** update actions/create-github-app-token action to v3.5.0 ([8f4447c](https://github.com/procinger/r3e-oci/commit/8f4447ce303ed7de08de18ce18f62c35a87f1e75))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([08ec7ab](https://github.com/procinger/r3e-oci/commit/08ec7abd0580f3f8b17029178a4c2b241ad4a58a))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([b1c408e](https://github.com/procinger/r3e-oci/commit/b1c408e265a106fda313302e6bacb5c46016dbf2))
+
 ## [0.1.6](https://github.com/procinger/r3e-oci/compare/v0.1.5...v0.1.6) (2026-12-10)
 
 
